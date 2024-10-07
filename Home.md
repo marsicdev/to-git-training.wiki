@@ -1,4 +1,4 @@
-# Practical Assignments for Day 1: Introduction to Git
+# GIT ‐ Effective Version Control
 
 ---
 
