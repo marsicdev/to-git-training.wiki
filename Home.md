@@ -8,3 +8,4 @@
 * Git -  [Git Tool](https://git-scm.com/downloads)
 * GitHub - [Create Account](https://github.com)
 * [Getting Starting with Git](https://docs.github.com/en/get-started/getting-started-with-git)
+* [Git Glossary - Intro to git](https://www.atlassian.com/git/glossary#commands)
