@@ -1,3 +1,5 @@
+# Git Practice Exercise: Step-by-Step Guide
+
 ## Objective:
 This exercise will guide you through the process of working with Git on a project, following tasks in a GitHub Project. You'll learn how to manage branches, make commits, push changes, and create pull requests (PRs) while linking your work to tasks in GitHub Projects.
 
