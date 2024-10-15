@@ -15,21 +15,28 @@
 
 ## Module 2 - Git Workflow
 
-* [Git Workflow - Presentation](https://docs.google.com/presentation/d/1bK6_WSNxzWRRLRTs-1E6f2JcRB180kXLiIHGthdnvN8/edit?usp=sharing)
+* [Git Workflow - Slides](https://docs.google.com/presentation/d/1bK6_WSNxzWRRLRTs-1E6f2JcRB180kXLiIHGthdnvN8/edit?usp=sharing)
+* [Git Workflow - Practical](https://github.com/marsicdev/to-git-training/wiki/Day-2:-GitHub-Workflow)
 
-## Module 3 - Collaboration and Best Practices
+**Lnks**
+* Sync Git - [Git remote](https://www.atlassian.com/git/tutorials/syncing)
+* Comparing Git workflows - [What you should know](https://www.atlassian.com/git/tutorials/comparing-workflows)
+* Legacy Git workflow - [git-flow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
+* git-flow - [A successful Git branching model - Legacy](https://nvie.com/posts/a-successful-git-branching-model/)
+* git-flow-cheatsheet - [git-flow Legacy Cheatsheet ](https://danielkummer.github.io/git-flow-cheatsheet/)
+
+
+## Module 3 - Git Collaboration
 
 * [Collaboration Flow and Best Practices - Presentation](https://docs.google.com/presentation/d/1CotxFQlePgdbF775lPZpGX1TUwpq8YoRgDGCzH69D5Q/edit?usp=sharing)
 
 **Lnks**
-* Git -  [Git Tool](https://git-scm.com/downloads)
+* Working with Forks - [About forks](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/about-forks)
 
 ## Module 4 - Team collaboration
 
-* 
+* [Movie Festival - Project](https://github.com/users/marsicdev/projects/1)
+* [Guides](https://github.com/marsicdev/to-git-training/wiki/Day-3:-Git-Practice-Exercise)
 
-## More Resources
-
-* Git -  [Git Tool](https://git-scm.com/downloads)
-* GitHub - [Create Account](https://github.com)
-* [Getting Starting with Git](https://docs.github.com/en/get-started/getting-started-with-git)
+**Links**
+* Collaboration - [Collaborative development](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/getting-started/about-collaborative-development-models)
