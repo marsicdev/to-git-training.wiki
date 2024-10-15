@@ -36,7 +36,7 @@
 ## Module 4 - Team collaboration
 
 * [Movie Festival - Project](https://github.com/users/marsicdev/projects/1)
-* [Guides](https://github.com/marsicdev/to-git-training/wiki/Day-3:-Git-Practice-Exercise)
+* [Guidelines](https://github.com/marsicdev/to-git-training/wiki/Day-4:-Git-Practice-Exercise) - Do NOT follow strictly  
 
 **Links**
 * Collaboration - [Collaborative development](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/getting-started/about-collaborative-development-models)
