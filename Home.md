@@ -29,14 +29,14 @@
 ## Module 3 - Git Collaboration
 
 * [Collaboration Flow and Best Practices - Presentation](https://docs.google.com/presentation/d/1CotxFQlePgdbF775lPZpGX1TUwpq8YoRgDGCzH69D5Q/edit?usp=sharing)
+* [Practical](https://github.com/marsicdev/to-git-training/wiki/Day-3:-Git-Practice-Exercise) - Do NOT follow strictly  
 
 **Lnks**
 * Working with Forks - [About forks](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/about-forks)
 
 ## Module 4 - Team collaboration
 
-* [Movie Festival - Project](https://github.com/users/marsicdev/projects/1)
-* [Guidelines](https://github.com/marsicdev/to-git-training/wiki/Day-4:-Git-Practice-Exercise) - Do NOT follow strictly  
+* [Movie Festival - Project](https://github.com/users/marsicdev/projects/4)
 
 **Links**
 * Collaboration - [Collaborative development](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/getting-started/about-collaborative-development-models)
